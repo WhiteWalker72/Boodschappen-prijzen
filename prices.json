@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T16:55:58.386Z",
+ "generatedAt": "2026-12-01T23:53:24.675Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -735,7 +735,7 @@
     "label": "Tastino Pitabroodjes 400 g (5 stuks)",
     "packSize": 5,
     "packUnit": "stuks",
-    "priceCents": 85
+    "priceCents": 83
    }
   },
   "ras el hanout": {
@@ -1096,7 +1096,7 @@
     "label": "Vemondo Vega balletjes 384 g",
     "packSize": 384,
     "packUnit": "g",
-    "priceCents": 269
+    "priceCents": 279
    }
   },
   "vegetarische gyros": {
