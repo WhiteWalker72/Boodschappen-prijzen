@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T23:53:24.675Z",
+ "generatedAt": "2026-12-04T05:58:06.262Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -912,7 +912,13 @@
     "label": "Go-Tan Sriracha 290 ml",
     "packSize": 290,
     "packUnit": "ml",
-    "priceCents": 315
+    "priceCents": 315,
+    "offer": {
+     "kind": "multibuy",
+     "label": "1 + 1 gratis",
+     "validFrom": "2026-12-07",
+     "validUntil": "2026-12-13"
+    }
    },
    "lidl": {
     "label": "Sriracha saus",
