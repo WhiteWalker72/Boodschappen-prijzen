@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-04T05:58:06.262Z",
+ "generatedAt": "2026-12-07T17:00:20.915Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -217,7 +217,7 @@
     "label": "Verstegen Garam masala 33 g",
     "packSize": 33,
     "packUnit": "g",
-    "priceCents": 299
+    "priceCents": 305
    }
   },
   "gepelde tomaat": {
@@ -243,8 +243,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-11-30",
-     "validUntil": "2026-12-06"
+     "validFrom": "2026-12-07",
+     "validUntil": "2026-12-13"
     }
    },
    "lidl": {
@@ -263,8 +263,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-11-30",
-     "validUntil": "2026-12-06"
+     "validFrom": "2026-12-07",
+     "validUntil": "2026-12-13"
     }
    },
    "lidl": {
@@ -307,7 +307,7 @@
     "label": "Sempio Gochujang 250 g",
     "packSize": 250,
     "packUnit": "g",
-    "priceCents": 279
+    "priceCents": 289
    },
    "lidl": {
     "label": "Gochujang saus",
@@ -601,7 +601,7 @@
     "label": "Patak’s Mango chutney 340 g",
     "packSize": 340,
     "packUnit": "g",
-    "priceCents": 349
+    "priceCents": 359
    }
   },
   "mayonaise": {
@@ -807,13 +807,7 @@
     "label": "AH Roerbakgroente Italiaans 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 229,
-    "offer": {
-     "kind": "multibuy",
-     "label": "2 voor €3,99",
-     "validFrom": "2026-11-30",
-     "validUntil": "2026-12-06"
-    }
+    "priceCents": 229
    },
    "lidl": {
     "label": "Hollandse roerbakgroente 400 g",
@@ -904,7 +898,8 @@
      "label": "Lidl Plus €1,29",
      "validFrom": "2026-11-26",
      "validUntil": "2026-12-06"
-    }
+    },
+    "stale": true
    }
   },
   "sriracha": {
@@ -954,7 +949,7 @@
     "label": "Verstegen Tandoori masala 34 g",
     "packSize": 34,
     "packUnit": "g",
-    "priceCents": 319
+    "priceCents": 329
    }
   },
   "tempeh": {
@@ -1194,7 +1189,7 @@
     "label": "Verstegen Za’atar 27 g",
     "packSize": 27,
     "packUnit": "g",
-    "priceCents": 349
+    "priceCents": 359
    }
   },
   "zoete aardappel": {
