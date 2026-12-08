@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T17:00:20.915Z",
+ "generatedAt": "2026-12-08T16:43:43.186Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -439,7 +439,7 @@
     "label": "IJsbergsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 95
+    "priceCents": 99
    }
   },
   "kikkererwt": {
