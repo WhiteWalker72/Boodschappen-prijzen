@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T16:43:43.186Z",
+ "generatedAt": "2026-12-09T18:58:28.990Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -467,7 +467,7 @@
     "label": "Knoflook 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 139
+    "priceCents": 149
    }
   },
   "knoflooksaus": {
@@ -785,7 +785,7 @@
     "label": "Rode uien 750 g",
     "packSize": 750,
     "packUnit": "g",
-    "priceCents": 85
+    "priceCents": 89
    }
   },
   "rodekool": {
@@ -1013,7 +1013,7 @@
     "label": "Trostomaten 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 190
+    "priceCents": 198
    }
   },
   "tomatensalsa": {
