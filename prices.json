@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-09T18:58:28.990Z",
+ "generatedAt": "2026-12-10T20:53:44.766Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -69,7 +69,7 @@
     "label": "Bloemkool per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 165
+    "priceCents": 179
    }
   },
   "broccoli": {
@@ -111,7 +111,14 @@
     "label": "Rode snacktomaten 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 275
+    "priceCents": 275,
+    "offer": {
+     "priceCents": 169,
+     "kind": "price",
+     "label": "Lidl Plus €1,69",
+     "validFrom": "2026-12-10",
+     "validUntil": "2026-12-20"
+    }
    }
   },
   "citroen": {
@@ -693,7 +700,14 @@
     "label": "Paprikamix 500 g (3 stuks)",
     "packSize": 3,
     "packUnit": "stuks",
-    "priceCents": 165
+    "priceCents": 165,
+    "offer": {
+     "priceCents": 119,
+     "kind": "price",
+     "label": "Lidl Plus €1,19",
+     "validFrom": "2026-12-10",
+     "validUntil": "2026-12-20"
+    }
    }
   },
   "passata": {
@@ -863,7 +877,7 @@
     "label": "Kropsla met kluit per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 62
+    "priceCents": 69
    }
   },
   "snelkookrijst": {
