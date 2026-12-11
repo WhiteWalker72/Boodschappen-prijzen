@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-10T20:53:44.766Z",
+ "generatedAt": "2026-12-11T21:59:08.558Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -35,7 +35,13 @@
     "label": "AH Avocado per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 149
+    "priceCents": 149,
+    "offer": {
+     "kind": "multibuy",
+     "label": "3 voor €2,99",
+     "validFrom": "2026-12-14",
+     "validUntil": "2026-12-20"
+    }
    },
    "lidl": {
     "label": "Avocado per stuk",
@@ -821,7 +827,13 @@
     "label": "AH Roerbakgroente Italiaans 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 229
+    "priceCents": 229,
+    "offer": {
+     "kind": "multibuy",
+     "label": "2e gratis",
+     "validFrom": "2026-12-14",
+     "validUntil": "2026-12-20"
+    }
    },
    "lidl": {
     "label": "Hollandse roerbakgroente 400 g",
