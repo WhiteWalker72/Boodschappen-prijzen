@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T21:59:08.558Z",
+ "generatedAt": "2026-12-12T20:44:31.889Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -222,7 +222,7 @@
     "label": "Feta 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 169
+    "priceCents": 159
    }
   },
   "garam masala": {
@@ -244,7 +244,7 @@
     "label": "Gepelde tomaten 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 63
+    "priceCents": 62
    }
   },
   "geraspte cheddar": {
@@ -396,7 +396,7 @@
     "label": "Pitabroodjes XXL 800 g",
     "packSize": 4,
     "packUnit": "stuks",
-    "priceCents": 149
+    "priceCents": 139
    }
   },
   "halloumi": {
@@ -466,7 +466,7 @@
     "label": "Kikkererwten 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 81
+    "priceCents": 62
    }
   },
   "knoflook": {
@@ -522,7 +522,7 @@
     "label": "Komkommer per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 67
+    "priceCents": 75
    }
   },
   "koriander": {
@@ -727,7 +727,7 @@
     "label": "Gezeefde tomaten 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 56
+    "priceCents": 54
    }
   },
   "peterselie": {
@@ -1081,7 +1081,7 @@
     "label": "Uien geel 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 85
+    "priceCents": 89
    }
   },
   "vastkokende aardappel": {
@@ -1257,7 +1257,7 @@
     "label": "Zwarte bonen (blik)",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 81
+    "priceCents": 62
    }
   }
  }
