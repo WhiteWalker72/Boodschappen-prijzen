@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-12T20:44:31.889Z",
+ "generatedAt": "2026-12-14T22:40:39.281Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -21,7 +21,7 @@
     "label": "AH Aardappelschijfjes 600 g",
     "packSize": 600,
     "packUnit": "g",
-    "priceCents": 125
+    "priceCents": 129
    },
    "lidl": {
     "label": "Chef Select Aardappelschijfjes 700 g",
@@ -256,8 +256,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-12-07",
-     "validUntil": "2026-12-13"
+     "validFrom": "2026-12-14",
+     "validUntil": "2026-12-20"
     }
    },
    "lidl": {
@@ -276,8 +276,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-12-07",
-     "validUntil": "2026-12-13"
+     "validFrom": "2026-12-14",
+     "validUntil": "2026-12-20"
     }
    },
    "lidl": {
@@ -488,7 +488,7 @@
     "label": "AH Knoflooksaus 300 ml",
     "packSize": 300,
     "packUnit": "ml",
-    "priceCents": 129
+    "priceCents": 115
    },
    "lidl": {
     "label": "Knoflooksaus",
@@ -516,7 +516,7 @@
     "label": "AH Komkommer per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 85
+    "priceCents": 89
    },
    "lidl": {
     "label": "Komkommer per stuk",
@@ -933,13 +933,7 @@
     "label": "Go-Tan Sriracha 290 ml",
     "packSize": 290,
     "packUnit": "ml",
-    "priceCents": 315,
-    "offer": {
-     "kind": "multibuy",
-     "label": "1 + 1 gratis",
-     "validFrom": "2026-12-07",
-     "validUntil": "2026-12-13"
-    }
+    "priceCents": 315
    },
    "lidl": {
     "label": "Sriracha saus",
@@ -1251,7 +1245,7 @@
     "label": "AH Terra Zwarte bonen 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 90
+    "priceCents": 95
    },
    "lidl": {
     "label": "Zwarte bonen (blik)",
