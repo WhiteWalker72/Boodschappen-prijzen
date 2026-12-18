@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T11:41:21.216Z",
+ "generatedAt": "2026-12-18T11:19:50.240Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -75,7 +75,14 @@
     "label": "Bloemkool per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 185
+    "priceCents": 185,
+    "offer": {
+     "priceCents": 149,
+     "kind": "price",
+     "label": "Lidl Plus €1,49",
+     "validFrom": "2026-12-18",
+     "validUntil": "2026-12-20"
+    }
    }
   },
   "broccoli": {
@@ -334,7 +341,14 @@
     "label": "AH Granaatappel per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 179
+    "priceCents": 179,
+    "offer": {
+     "priceCents": 134,
+     "kind": "price",
+     "label": "25% korting",
+     "validFrom": "2026-12-21",
+     "validUntil": "2026-12-27"
+    }
    },
    "lidl": {
     "label": "Granaatappel per stuk",
