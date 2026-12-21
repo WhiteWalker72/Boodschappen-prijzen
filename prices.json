@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-19T10:47:20.229Z",
+ "generatedAt": "2026-12-21T12:59:13.112Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -35,13 +35,7 @@
     "label": "AH Avocado per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 149,
-    "offer": {
-     "kind": "multibuy",
-     "label": "3 voor €2,99",
-     "validFrom": "2026-12-14",
-     "validUntil": "2026-12-20"
-    }
+    "priceCents": 149
    },
    "lidl": {
     "label": "Avocado per stuk",
@@ -61,7 +55,14 @@
     "label": "Bio basilicum in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189
+    "priceCents": 189,
+    "offer": {
+     "priceCents": 129,
+     "kind": "price",
+     "label": "Lidl Plus €1,29",
+     "validFrom": "2026-12-21",
+     "validUntil": "2026-12-27"
+    }
    }
   },
   "bloemkool": {
@@ -129,8 +130,8 @@
      "priceCents": 169,
      "kind": "price",
      "label": "Lidl Plus €1,69",
-     "validFrom": "2026-12-10",
-     "validUntil": "2026-12-20"
+     "validFrom": "2026-12-21",
+     "validUntil": "2026-12-22"
     }
    }
   },
@@ -209,7 +210,7 @@
     "label": "AH Terra Biologische falafel 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 155
+    "priceCents": 149
    },
    "lidl": {
     "label": "Vegan falafel 200 g",
@@ -263,8 +264,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-12-14",
-     "validUntil": "2026-12-20"
+     "validFrom": "2026-12-21",
+     "validUntil": "2026-12-27"
     }
    },
    "lidl": {
@@ -283,8 +284,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-12-14",
-     "validUntil": "2026-12-20"
+     "validFrom": "2026-12-21",
+     "validUntil": "2026-12-27"
     }
    },
    "lidl": {
@@ -720,14 +721,7 @@
     "label": "Paprikamix 500 g (3 stuks)",
     "packSize": 3,
     "packUnit": "stuks",
-    "priceCents": 165,
-    "offer": {
-     "priceCents": 119,
-     "kind": "price",
-     "label": "Lidl Plus €1,19",
-     "validFrom": "2026-12-10",
-     "validUntil": "2026-12-20"
-    }
+    "priceCents": 165
    }
   },
   "passata": {
@@ -755,7 +749,14 @@
     "label": "Bio peterselie in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189
+    "priceCents": 189,
+    "offer": {
+     "priceCents": 129,
+     "kind": "price",
+     "label": "Lidl Plus €1,29",
+     "validFrom": "2026-12-21",
+     "validUntil": "2026-12-27"
+    }
    }
   },
   "pitabroodje": {
@@ -841,13 +842,7 @@
     "label": "AH Roerbakgroente Italiaans 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 229,
-    "offer": {
-     "kind": "multibuy",
-     "label": "2e gratis",
-     "validFrom": "2026-12-14",
-     "validUntil": "2026-12-20"
-    }
+    "priceCents": 229
    },
    "lidl": {
     "label": "Hollandse roerbakgroente 400 g",
@@ -1125,7 +1120,7 @@
     "label": "AH Terra Plantaardige balletjes 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 155
+    "priceCents": 149
    },
    "lidl": {
     "label": "Vemondo Vega balletjes 384 g",
