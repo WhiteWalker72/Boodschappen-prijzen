@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-22T12:42:37.749Z",
+ "generatedAt": "2026-12-23T12:19:32.006Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -41,7 +41,8 @@
     "label": "Avocado per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    }
   },
   "basilicum": {
@@ -125,14 +126,7 @@
     "label": "Rode snacktomaten 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 275,
-    "offer": {
-     "priceCents": 169,
-     "kind": "price",
-     "label": "Lidl Plus €1,69",
-     "validFrom": "2026-12-21",
-     "validUntil": "2026-12-22"
-    }
+    "priceCents": 275
    }
   },
   "citroen": {
@@ -146,7 +140,8 @@
     "label": "Bio citroen per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 69
+    "priceCents": 69,
+    "stale": true
    }
   },
   "courgette": {
