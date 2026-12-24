@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T12:19:32.006Z",
+ "generatedAt": "2026-12-24T12:28:35.332Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -42,7 +42,13 @@
     "packSize": 1,
     "packUnit": "stuks",
     "priceCents": 129,
-    "stale": true
+    "offer": {
+     "priceCents": 69,
+     "kind": "price",
+     "label": "Lidl Plus €0,69",
+     "validFrom": "2026-12-24",
+     "validUntil": "2027-01-03"
+    }
    }
   },
   "basilicum": {
@@ -77,14 +83,7 @@
     "label": "Bloemkool per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 195,
-    "offer": {
-     "priceCents": 149,
-     "kind": "price",
-     "label": "Lidl Plus €1,49",
-     "validFrom": "2026-12-22",
-     "validUntil": "2026-12-23"
-    }
+    "priceCents": 199
    }
   },
   "broccoli": {
@@ -141,7 +140,13 @@
     "packSize": 1,
     "packUnit": "stuks",
     "priceCents": 69,
-    "stale": true
+    "offer": {
+     "priceCents": 49,
+     "kind": "price",
+     "label": "Lidl Plus €0,49",
+     "validFrom": "2026-12-24",
+     "validUntil": "2027-01-03"
+    }
    }
   },
   "courgette": {
@@ -462,7 +467,7 @@
     "label": "IJsbergsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 99
+    "priceCents": 79
    }
   },
   "kikkererwt": {
@@ -893,7 +898,7 @@
     "label": "Kropsla met kluit per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 79
+    "priceCents": 89
    }
   },
   "snelkookrijst": {
