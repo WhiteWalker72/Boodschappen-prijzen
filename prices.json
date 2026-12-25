@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T12:28:35.332Z",
+ "generatedAt": "2026-12-25T12:14:33.389Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -920,7 +920,13 @@
     "label": "AH Spinazie 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 189
+    "priceCents": 189,
+    "offer": {
+     "kind": "multibuy",
+     "label": "2 voor €2,49",
+     "validFrom": "2026-12-28",
+     "validUntil": "2027-01-03"
+    }
    },
    "lidl": {
     "label": "Gewassen spinazie 450 g",
