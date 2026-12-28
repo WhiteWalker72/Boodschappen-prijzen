@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T12:14:33.389Z",
+ "generatedAt": "2026-12-28T14:18:13.054Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
     "label": "AH Aardappelkroketjes 600 g",
     "packSize": 600,
     "packUnit": "g",
-    "priceCents": 95
+    "priceCents": 99
    },
    "lidl": {
     "label": "Aardappelkroketten (diepvries) 1 kg",
@@ -62,14 +62,7 @@
     "label": "Bio basilicum in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189,
-    "offer": {
-     "priceCents": 129,
-     "kind": "price",
-     "label": "Lidl Plus €1,29",
-     "validFrom": "2026-12-21",
-     "validUntil": "2026-12-27"
-    }
+    "priceCents": 189
    }
   },
   "bloemkool": {
@@ -119,13 +112,20 @@
     "label": "AH Cherrytomaten 250 g",
     "packSize": 250,
     "packUnit": "g",
-    "priceCents": 105
+    "priceCents": 109
    },
    "lidl": {
     "label": "Rode snacktomaten 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 275
+    "priceCents": 275,
+    "offer": {
+     "priceCents": 189,
+     "kind": "price",
+     "label": "Lidl Plus €1,89",
+     "validFrom": "2026-12-28",
+     "validUntil": "2027-01-03"
+    }
    }
   },
   "citroen": {
@@ -246,7 +246,7 @@
     "label": "AH Tomaten gepeld 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 65
+    "priceCents": 69
    },
    "lidl": {
     "label": "Gepelde tomaten 400 g",
@@ -264,8 +264,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-12-21",
-     "validUntil": "2026-12-27"
+     "validFrom": "2026-12-28",
+     "validUntil": "2027-01-03"
     }
    },
    "lidl": {
@@ -284,8 +284,8 @@
     "offer": {
      "kind": "multibuy",
      "label": "2 voor €5,00",
-     "validFrom": "2026-12-21",
-     "validUntil": "2026-12-27"
+     "validFrom": "2026-12-28",
+     "validUntil": "2027-01-03"
     }
    },
    "lidl": {
@@ -342,14 +342,7 @@
     "label": "AH Granaatappel per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 179,
-    "offer": {
-     "priceCents": 134,
-     "kind": "price",
-     "label": "25% korting",
-     "validFrom": "2026-12-21",
-     "validUntil": "2026-12-27"
-    }
+    "priceCents": 179
    },
    "lidl": {
     "label": "Granaatappel per stuk",
@@ -377,7 +370,7 @@
     "label": "AH Groene pesto 190 g",
     "packSize": 190,
     "packUnit": "g",
-    "priceCents": 113
+    "priceCents": 115
    },
    "lidl": {
     "label": "Pesto genovese 190 g",
@@ -467,7 +460,7 @@
     "label": "IJsbergsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 79
+    "priceCents": 99
    }
   },
   "kikkererwt": {
@@ -565,7 +558,8 @@
     "label": "Chef Select Mini krieltjes naturel 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 149
+    "priceCents": 149,
+    "stale": true
    }
   },
   "lente-ui": {
@@ -749,14 +743,7 @@
     "label": "Bio peterselie in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189,
-    "offer": {
-     "priceCents": 129,
-     "kind": "price",
-     "label": "Lidl Plus €1,29",
-     "validFrom": "2026-12-21",
-     "validUntil": "2026-12-27"
-    }
+    "priceCents": 189
    }
   },
   "pitabroodje": {
@@ -892,7 +879,7 @@
     "label": "AH Kropsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 79
+    "priceCents": 89
    },
    "lidl": {
     "label": "Kropsla met kluit per stuk",
@@ -1048,7 +1035,8 @@
     "label": "Trostomaten 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 198
+    "priceCents": 198,
+    "stale": true
    }
   },
   "tomatensalsa": {
