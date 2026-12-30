@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T13:32:31.299Z",
+ "generatedAt": "2026-12-30T12:51:14.949Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -524,7 +524,7 @@
     "label": "AH Komkommer per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 89
+    "priceCents": 95
    },
    "lidl": {
     "label": "Komkommer per stuk",
@@ -879,7 +879,7 @@
     "label": "AH Kropsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 89
+    "priceCents": 99
    },
    "lidl": {
     "label": "Kropsla met kluit per stuk",
