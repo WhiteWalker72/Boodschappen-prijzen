@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T12:51:14.949Z",
+ "generatedAt": "2026-12-31T13:07:19.894Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -62,7 +62,14 @@
     "label": "Bio basilicum in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189
+    "priceCents": 189,
+    "offer": {
+     "priceCents": 99,
+     "kind": "price",
+     "label": "Lidl Plus €0,99",
+     "validFrom": "2026-12-31",
+     "validUntil": "2027-01-01"
+    }
    }
   },
   "bloemkool": {
@@ -123,8 +130,8 @@
      "priceCents": 189,
      "kind": "price",
      "label": "Lidl Plus €1,89",
-     "validFrom": "2026-12-28",
-     "validUntil": "2027-01-03"
+     "validFrom": "2026-12-31",
+     "validUntil": "2027-01-04"
     }
    }
   },
@@ -558,8 +565,7 @@
     "label": "Chef Select Mini krieltjes naturel 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 149,
-    "stale": true
+    "priceCents": 149
    }
   },
   "lente-ui": {
@@ -715,7 +721,7 @@
     "label": "Paprikamix 500 g (3 stuks)",
     "packSize": 3,
     "packUnit": "stuks",
-    "priceCents": 169
+    "priceCents": 179
    }
   },
   "passata": {
@@ -743,7 +749,14 @@
     "label": "Bio peterselie in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189
+    "priceCents": 189,
+    "offer": {
+     "priceCents": 99,
+     "kind": "price",
+     "label": "Lidl Plus €0,99",
+     "validFrom": "2026-12-31",
+     "validUntil": "2027-01-01"
+    }
    }
   },
   "pitabroodje": {
@@ -885,7 +898,7 @@
     "label": "Kropsla met kluit per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 89
+    "priceCents": 79
    }
   },
   "snelkookrijst": {
@@ -1036,7 +1049,13 @@
     "packSize": 1000,
     "packUnit": "g",
     "priceCents": 198,
-    "stale": true
+    "offer": {
+     "priceCents": 69,
+     "kind": "price",
+     "label": "Lidl Plus €0,69",
+     "validFrom": "2026-12-31",
+     "validUntil": "2027-01-10"
+    }
    }
   },
   "tomatensalsa": {
