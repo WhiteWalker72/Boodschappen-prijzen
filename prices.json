@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-31T13:07:19.894Z",
+ "generatedAt": "2027-01-01T13:40:20.808Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
@@ -307,7 +307,13 @@
     "label": "AH Goudse oud 48+ geraspt 175 g",
     "packSize": 175,
     "packUnit": "g",
-    "priceCents": 429
+    "priceCents": 429,
+    "offer": {
+     "kind": "multibuy",
+     "label": "2 voor €5,50",
+     "validFrom": "2027-01-04",
+     "validUntil": "2027-01-10"
+    }
    },
    "lidl": {
     "label": "Goudse kaas extra oud geraspt 200 g",
@@ -842,7 +848,13 @@
     "label": "AH Roerbakgroente Italiaans 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 229
+    "priceCents": 229,
+    "offer": {
+     "kind": "multibuy",
+     "label": "2e gratis",
+     "validFrom": "2027-01-04",
+     "validUntil": "2027-01-10"
+    }
    },
    "lidl": {
     "label": "Hollandse roerbakgroente 400 g",
