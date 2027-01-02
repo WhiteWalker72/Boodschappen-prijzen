@@ -1,13 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T13:40:20.808Z",
+ "generatedAt": "2027-01-02T12:14:49.480Z",
  "products": {
   "aardappelkroketjes": {
    "ah": {
     "label": "AH Aardappelkroketjes 600 g",
     "packSize": 600,
     "packUnit": "g",
-    "priceCents": 99
+    "priceCents": 99,
+    "stale": true
    },
    "lidl": {
     "label": "Aardappelkroketten (diepvries) 1 kg",
@@ -21,7 +22,8 @@
     "label": "AH Aardappelschijfjes 600 g",
     "packSize": 600,
     "packUnit": "g",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Chef Select Aardappelschijfjes 700 g",
@@ -35,7 +37,8 @@
     "label": "AH Avocado per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 149
+    "priceCents": 149,
+    "stale": true
    },
    "lidl": {
     "label": "Avocado per stuk",
@@ -56,20 +59,14 @@
     "label": "AH Basilicum 22 g",
     "packSize": 22,
     "packUnit": "g",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Bio basilicum in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189,
-    "offer": {
-     "priceCents": 99,
-     "kind": "price",
-     "label": "Lidl Plus €0,99",
-     "validFrom": "2026-12-31",
-     "validUntil": "2027-01-01"
-    }
+    "priceCents": 189
    }
   },
   "bloemkool": {
@@ -77,7 +74,8 @@
     "label": "AH Biologisch Bloemkool per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 299
+    "priceCents": 299,
+    "stale": true
    },
    "lidl": {
     "label": "Bloemkool per stuk",
@@ -91,7 +89,8 @@
     "label": "AH Broccoli 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 269
+    "priceCents": 269,
+    "stale": true
    },
    "lidl": {
     "label": "Broccoliroosjes 400 g",
@@ -105,7 +104,8 @@
     "label": "AH Biologisch Volkoren bulgur 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 159
+    "priceCents": 159,
+    "stale": true
    },
    "lidl": {
     "label": "Bio couscous-bulgur 500 g",
@@ -119,7 +119,8 @@
     "label": "AH Cherrytomaten 250 g",
     "packSize": 250,
     "packUnit": "g",
-    "priceCents": 109
+    "priceCents": 109,
+    "stale": true
    },
    "lidl": {
     "label": "Rode snacktomaten 500 g",
@@ -140,7 +141,8 @@
     "label": "AH Citroen per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 75
+    "priceCents": 75,
+    "stale": true
    },
    "lidl": {
     "label": "Bio citroen per stuk",
@@ -161,7 +163,8 @@
     "label": "AH Courgette per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 85
+    "priceCents": 85,
+    "stale": true
    },
    "lidl": {
     "label": "Courgette per stuk",
@@ -175,7 +178,8 @@
     "label": "AH Crème fraîche 30% vet 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 179
+    "priceCents": 179,
+    "stale": true
    },
    "lidl": {
     "label": "Crème fraîche 30% 200 g",
@@ -189,7 +193,8 @@
     "label": "AH Terra Gepelde edamame boontjes 450 g",
     "packSize": 450,
     "packUnit": "g",
-    "priceCents": 249
+    "priceCents": 249,
+    "stale": true
    },
    "lidl": {
     "label": "Edamame sojabonen 400 g",
@@ -203,7 +208,8 @@
     "label": "AH Witte vrije-uitloopeieren M 6 stuks",
     "packSize": 6,
     "packUnit": "stuks",
-    "priceCents": 199
+    "priceCents": 199,
+    "stale": true
    },
    "lidl": {
     "label": "Kipster scharreleieren 6 stuks",
@@ -217,7 +223,8 @@
     "label": "AH Terra Biologische falafel 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 149
+    "priceCents": 149,
+    "stale": true
    },
    "lidl": {
     "label": "Vegan falafel 200 g",
@@ -231,7 +238,8 @@
     "label": "AH Griekse feta 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 179
+    "priceCents": 179,
+    "stale": true
    },
    "lidl": {
     "label": "Feta 200 g",
@@ -245,7 +253,8 @@
     "label": "Verstegen Garam masala 33 g",
     "packSize": 33,
     "packUnit": "g",
-    "priceCents": 305
+    "priceCents": 305,
+    "stale": true
    }
   },
   "gepelde tomaat": {
@@ -253,7 +262,8 @@
     "label": "AH Tomaten gepeld 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 69
+    "priceCents": 69,
+    "stale": true
    },
    "lidl": {
     "label": "Gepelde tomaten 400 g",
@@ -273,7 +283,8 @@
      "label": "2 voor €5,00",
      "validFrom": "2026-12-28",
      "validUntil": "2027-01-03"
-    }
+    },
+    "stale": true
    },
    "lidl": {
     "label": "Cheddar geraspt 150 g",
@@ -293,7 +304,8 @@
      "label": "2 voor €5,00",
      "validFrom": "2026-12-28",
      "validUntil": "2027-01-03"
-    }
+    },
+    "stale": true
    },
    "lidl": {
     "label": "Mozzarella geraspt 200 g",
@@ -313,7 +325,8 @@
      "label": "2 voor €5,50",
      "validFrom": "2027-01-04",
      "validUntil": "2027-01-10"
-    }
+    },
+    "stale": true
    },
    "lidl": {
     "label": "Goudse kaas extra oud geraspt 200 g",
@@ -327,7 +340,8 @@
     "label": "AH Gnocchi 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 149
+    "priceCents": 149,
+    "stale": true
    },
    "lidl": {
     "label": "Gnocchi 500 g",
@@ -341,7 +355,8 @@
     "label": "Sempio Gochujang 250 g",
     "packSize": 250,
     "packUnit": "g",
-    "priceCents": 289
+    "priceCents": 289,
+    "stale": true
    },
    "lidl": {
     "label": "Gochujang saus",
@@ -355,7 +370,8 @@
     "label": "AH Granaatappel per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 179
+    "priceCents": 179,
+    "stale": true
    },
    "lidl": {
     "label": "Granaatappel per stuk",
@@ -369,7 +385,8 @@
     "label": "AH Yoghurt Griekse stijl 5% 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 179
+    "priceCents": 179,
+    "stale": true
    },
    "lidl": {
     "label": "Griekse yoghurt 500 g",
@@ -383,7 +400,8 @@
     "label": "AH Groene pesto 190 g",
     "packSize": 190,
     "packUnit": "g",
-    "priceCents": 115
+    "priceCents": 115,
+    "stale": true
    },
    "lidl": {
     "label": "Pesto genovese 190 g",
@@ -397,7 +415,8 @@
     "label": "AH Bouillon groente (tabletten) 120 g",
     "packSize": 120,
     "packUnit": "g",
-    "priceCents": 55
+    "priceCents": 55,
+    "stale": true
    },
    "lidl": {
     "label": "Groentebouillonblokjes 120 g",
@@ -411,7 +430,8 @@
     "label": "AH Witte pita’s 5 stuks",
     "packSize": 5,
     "packUnit": "stuks",
-    "priceCents": 85
+    "priceCents": 85,
+    "stale": true
    },
    "lidl": {
     "label": "Pitabroodjes XXL 800 g",
@@ -425,7 +445,8 @@
     "label": "AH Halloumi 225 g",
     "packSize": 225,
     "packUnit": "g",
-    "priceCents": 269
+    "priceCents": 269,
+    "stale": true
    },
    "lidl": {
     "label": "Halloumi 225 g",
@@ -439,7 +460,8 @@
     "label": "Souq Milde harissa 190 g",
     "packSize": 190,
     "packUnit": "g",
-    "priceCents": 399
+    "priceCents": 399,
+    "stale": true
    },
    "lidl": {
     "label": "Harissa pasta 190 g",
@@ -453,7 +475,8 @@
     "label": "AH Terra Hummus naturel 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 128
+    "priceCents": 128,
+    "stale": true
    },
    "lidl": {
     "label": "Hummus 200 g",
@@ -467,7 +490,8 @@
     "label": "AH IJsbergsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 109
+    "priceCents": 109,
+    "stale": true
    },
    "lidl": {
     "label": "IJsbergsla per stuk",
@@ -481,7 +505,8 @@
     "label": "AH Terra Kikkererwten 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 89
+    "priceCents": 89,
+    "stale": true
    },
    "lidl": {
     "label": "Kikkererwten 400 g",
@@ -495,7 +520,8 @@
     "label": "AH Knoflook 2 bollen",
     "packSize": 2,
     "packUnit": "stuks",
-    "priceCents": 119
+    "priceCents": 119,
+    "stale": true
    },
    "lidl": {
     "label": "Knoflook 200 g",
@@ -509,7 +535,8 @@
     "label": "AH Knoflooksaus 300 ml",
     "packSize": 300,
     "packUnit": "ml",
-    "priceCents": 115
+    "priceCents": 115,
+    "stale": true
    },
    "lidl": {
     "label": "Knoflooksaus",
@@ -523,7 +550,8 @@
     "label": "AH Kokosmelk 200 ml",
     "packSize": 200,
     "packUnit": "ml",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Kokosmelk 400 ml",
@@ -537,7 +565,8 @@
     "label": "AH Komkommer per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 95
+    "priceCents": 95,
+    "stale": true
    },
    "lidl": {
     "label": "Komkommer per stuk",
@@ -551,7 +580,8 @@
     "label": "AH Koriander 15 g",
     "packSize": 15,
     "packUnit": "g",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Koriander",
@@ -565,7 +595,8 @@
     "label": "AH Mini krieltjes 600 g",
     "packSize": 600,
     "packUnit": "g",
-    "priceCents": 125
+    "priceCents": 125,
+    "stale": true
    },
    "lidl": {
     "label": "Chef Select Mini krieltjes naturel 1 kg",
@@ -579,7 +610,8 @@
     "label": "AH Bosui per bosje",
     "packSize": 6,
     "packUnit": "stuks",
-    "priceCents": 99
+    "priceCents": 99,
+    "stale": true
    },
    "lidl": {
     "label": "Lente-ui per bosje",
@@ -593,7 +625,8 @@
     "label": "AH Limoen per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 69
+    "priceCents": 69,
+    "stale": true
    },
    "lidl": {
     "label": "Limoenen 3 stuks",
@@ -607,7 +640,8 @@
     "label": "AH Terra Linzen 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 99
+    "priceCents": 99,
+    "stale": true
    },
    "lidl": {
     "label": "Linzen 400 g",
@@ -621,7 +655,8 @@
     "label": "AH Maiskorrels 340 g",
     "packSize": 340,
     "packUnit": "g",
-    "priceCents": 119
+    "priceCents": 119,
+    "stale": true
    },
    "lidl": {
     "label": "Maïs 425 ml",
@@ -635,7 +670,8 @@
     "label": "Patak’s Mango chutney 340 g",
     "packSize": 340,
     "packUnit": "g",
-    "priceCents": 359
+    "priceCents": 359,
+    "stale": true
    }
   },
   "mayonaise": {
@@ -643,7 +679,8 @@
     "label": "AH Mayonaise zacht en romig 170 ml",
     "packSize": 170,
     "packUnit": "ml",
-    "priceCents": 89
+    "priceCents": 89,
+    "stale": true
    },
    "lidl": {
     "label": "Mayonaise in tube 170 ml",
@@ -657,7 +694,8 @@
     "label": "AH Mozzarella",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 89
+    "priceCents": 89,
+    "stale": true
    },
    "lidl": {
     "label": "Mozzarella 125 g",
@@ -671,7 +709,8 @@
     "label": "AH Naanbrood 240 g (2 stuks)",
     "packSize": 2,
     "packUnit": "stuks",
-    "priceCents": 179
+    "priceCents": 179,
+    "stale": true
    },
    "lidl": {
     "label": "Naanbrood 260 g (2 stuks)",
@@ -685,7 +724,8 @@
     "label": "AH Biologisch Orzo 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 189
+    "priceCents": 189,
+    "stale": true
    },
    "lidl": {
     "label": "Orzo",
@@ -699,7 +739,8 @@
     "label": "AH Airfryer ovenfriet 750 g",
     "packSize": 750,
     "packUnit": "g",
-    "priceCents": 115
+    "priceCents": 115,
+    "stale": true
    },
    "lidl": {
     "label": "Harvest Basket Ovenfriet 1 kg",
@@ -713,7 +754,8 @@
     "label": "Param Paneer 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 249
+    "priceCents": 249,
+    "stale": true
    }
   },
   "paprika": {
@@ -721,7 +763,8 @@
     "label": "AH Paprika rood per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Paprikamix 500 g (3 stuks)",
@@ -735,7 +778,8 @@
     "label": "AH Tomaten passata 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 55
+    "priceCents": 55,
+    "stale": true
    },
    "lidl": {
     "label": "Gezeefde tomaten 500 g",
@@ -749,20 +793,14 @@
     "label": "AH Platte peterselie 15 g",
     "packSize": 15,
     "packUnit": "g",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Bio peterselie in pot",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 189,
-    "offer": {
-     "priceCents": 99,
-     "kind": "price",
-     "label": "Lidl Plus €0,99",
-     "validFrom": "2026-12-31",
-     "validUntil": "2027-01-01"
-    }
+    "priceCents": 189
    }
   },
   "pitabroodje": {
@@ -770,7 +808,8 @@
     "label": "AH Pita broodjes 10 stuks",
     "packSize": 10,
     "packUnit": "stuks",
-    "priceCents": 75
+    "priceCents": 75,
+    "stale": true
    },
    "lidl": {
     "label": "Tastino Pitabroodjes 400 g (5 stuks)",
@@ -784,7 +823,8 @@
     "label": "Verstegen Ras el hanout 34 g",
     "packSize": 34,
     "packUnit": "g",
-    "priceCents": 299
+    "priceCents": 299,
+    "stale": true
    }
   },
   "rijst": {
@@ -792,7 +832,8 @@
     "label": "AH Basmatirijst 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 135
+    "priceCents": 135,
+    "stale": true
    },
    "lidl": {
     "label": "Basmati rijst 1 kg",
@@ -806,7 +847,8 @@
     "label": "AH Terra Biologisch rode linzen 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 199
+    "priceCents": 199,
+    "stale": true
    },
    "lidl": {
     "label": "Rode linzen",
@@ -820,7 +862,8 @@
     "label": "AH Rode uien 3 stuks",
     "packSize": 3,
     "packUnit": "stuks",
-    "priceCents": 109
+    "priceCents": 109,
+    "stale": true
    },
    "lidl": {
     "label": "Rode uien 750 g",
@@ -834,7 +877,8 @@
     "label": "AH Biologisch Rode kool per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 199
+    "priceCents": 199,
+    "stale": true
    },
    "lidl": {
     "label": "Rode kool per stuk",
@@ -854,7 +898,8 @@
      "label": "2e gratis",
      "validFrom": "2027-01-04",
      "validUntil": "2027-01-10"
-    }
+    },
+    "stale": true
    },
    "lidl": {
     "label": "Hollandse roerbakgroente 400 g",
@@ -868,7 +913,8 @@
     "label": "AH Rucola 85 g",
     "packSize": 85,
     "packUnit": "g",
-    "priceCents": 109
+    "priceCents": 109,
+    "stale": true
    },
    "lidl": {
     "label": "Rucola 85 g",
@@ -882,7 +928,8 @@
     "label": "AH Sambal oelek 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 99
+    "priceCents": 99,
+    "stale": true
    },
    "lidl": {
     "label": "Sambal oelek 560 g",
@@ -896,7 +943,8 @@
     "label": "AH Sesamzaad 100 g",
     "packSize": 100,
     "packUnit": "g",
-    "priceCents": 299
+    "priceCents": 299,
+    "stale": true
    }
   },
   "sla": {
@@ -904,7 +952,8 @@
     "label": "AH Kropsla per stuk",
     "packSize": 1,
     "packUnit": "stuks",
-    "priceCents": 99
+    "priceCents": 99,
+    "stale": true
    },
    "lidl": {
     "label": "Kropsla met kluit per stuk",
@@ -918,7 +967,8 @@
     "label": "AH Witte snelkookrijst 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 45
+    "priceCents": 45,
+    "stale": true
    },
    "lidl": {
     "label": "Rijst 400 g",
@@ -938,7 +988,8 @@
      "label": "2 voor €2,49",
      "validFrom": "2026-12-28",
      "validUntil": "2027-01-03"
-    }
+    },
+    "stale": true
    },
    "lidl": {
     "label": "Gewassen spinazie 450 g",
@@ -960,7 +1011,8 @@
     "label": "Go-Tan Sriracha 290 ml",
     "packSize": 290,
     "packUnit": "ml",
-    "priceCents": 315
+    "priceCents": 315,
+    "stale": true
    },
    "lidl": {
     "label": "Sriracha saus",
@@ -974,7 +1026,8 @@
     "label": "AH Sushi rijst 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 249
+    "priceCents": 249,
+    "stale": true
    },
    "lidl": {
     "label": "Sushi rijst 500 g",
@@ -988,7 +1041,8 @@
     "label": "AH Taco seasoning mix 35 g",
     "packSize": 35,
     "packUnit": "g",
-    "priceCents": 85
+    "priceCents": 85,
+    "stale": true
    }
   },
   "tandoori kruiden": {
@@ -996,7 +1050,8 @@
     "label": "Verstegen Tandoori masala 34 g",
     "packSize": 34,
     "packUnit": "g",
-    "priceCents": 329
+    "priceCents": 329,
+    "stale": true
    }
   },
   "tempeh": {
@@ -1004,7 +1059,8 @@
     "label": "AH Terra Tempeh 250 g",
     "packSize": 250,
     "packUnit": "g",
-    "priceCents": 159
+    "priceCents": 159,
+    "stale": true
    },
    "lidl": {
     "label": "Vemondo Plantaardige tempehblokjes 180 g",
@@ -1018,7 +1074,8 @@
     "label": "AH Woksaus teriyaki 180 ml",
     "packSize": 180,
     "packUnit": "ml",
-    "priceCents": 149
+    "priceCents": 149,
+    "stale": true
    },
    "lidl": {
     "label": "Woksaus teriyaki 150 ml",
@@ -1032,7 +1089,8 @@
     "label": "AH Tikka masala kruidenpasta 90 g",
     "packSize": 90,
     "packUnit": "g",
-    "priceCents": 139
+    "priceCents": 139,
+    "stale": true
    }
   },
   "tofu": {
@@ -1040,7 +1098,8 @@
     "label": "AH Terra Biologische tofu 325 g",
     "packSize": 325,
     "packUnit": "g",
-    "priceCents": 125
+    "priceCents": 125,
+    "stale": true
    },
    "lidl": {
     "label": "Tofu 360 g",
@@ -1054,7 +1113,8 @@
     "label": "AH Tomaten 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 199
+    "priceCents": 199,
+    "stale": true
    },
    "lidl": {
     "label": "Trostomaten 1 kg",
@@ -1075,7 +1135,8 @@
     "label": "AH Salsa mild 300 g",
     "packSize": 300,
     "packUnit": "g",
-    "priceCents": 119
+    "priceCents": 119,
+    "stale": true
    },
    "lidl": {
     "label": "Salsa dip 300 g",
@@ -1089,7 +1150,8 @@
     "label": "AH Tzatziki 150 g",
     "packSize": 150,
     "packUnit": "g",
-    "priceCents": 145
+    "priceCents": 145,
+    "stale": true
    },
    "lidl": {
     "label": "Tzatziki 250 g",
@@ -1103,7 +1165,8 @@
     "label": "AH Gele uien 3 stuks",
     "packSize": 3,
     "packUnit": "stuks",
-    "priceCents": 95
+    "priceCents": 95,
+    "stale": true
    },
    "lidl": {
     "label": "Uien geel 1 kg",
@@ -1117,7 +1180,8 @@
     "label": "AH Vastkokende aardappelen 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 139
+    "priceCents": 139,
+    "stale": true
    },
    "lidl": {
     "label": "Aardappelen vastkokend 1 kg",
@@ -1131,7 +1195,8 @@
     "label": "AH Terra Plantaardige kipstukjes 300 g",
     "packSize": 300,
     "packUnit": "g",
-    "priceCents": 359
+    "priceCents": 359,
+    "stale": true
    },
    "lidl": {
     "label": "Vemondo Plantaardige kipstukjes 160 g",
@@ -1145,7 +1210,8 @@
     "label": "AH Terra Plantaardige balletjes 200 g",
     "packSize": 200,
     "packUnit": "g",
-    "priceCents": 149
+    "priceCents": 149,
+    "stale": true
    },
    "lidl": {
     "label": "Vemondo Vega balletjes 384 g",
@@ -1159,7 +1225,8 @@
     "label": "Vivera Plantaardige gyros 175 g",
     "packSize": 175,
     "packUnit": "g",
-    "priceCents": 369
+    "priceCents": 369,
+    "stale": true
    },
    "lidl": {
     "label": "Vegan gyros met ui 300 g",
@@ -1173,7 +1240,8 @@
     "label": "AH Terra Plantaardige shoarma 300 g",
     "packSize": 300,
     "packUnit": "g",
-    "priceCents": 299
+    "priceCents": 299,
+    "stale": true
    },
    "lidl": {
     "label": "Vemondo Plantaardige shoarma 300 g",
@@ -1187,7 +1255,8 @@
     "label": "AH Munt 15 g",
     "packSize": 15,
     "packUnit": "g",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Munt 40 g",
@@ -1201,7 +1270,8 @@
     "label": "AH Terra Witte bonen 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 89
+    "priceCents": 89,
+    "stale": true
    },
    "lidl": {
     "label": "Witte bonen 540 g",
@@ -1215,7 +1285,8 @@
     "label": "AH Wortelen 500 g",
     "packSize": 500,
     "packUnit": "g",
-    "priceCents": 129
+    "priceCents": 129,
+    "stale": true
    },
    "lidl": {
     "label": "Waspeen 500 g",
@@ -1229,7 +1300,8 @@
     "label": "AH Tortilla wraps naturel medium 8 stuks",
     "packSize": 8,
     "packUnit": "stuks",
-    "priceCents": 95
+    "priceCents": 95,
+    "stale": true
    },
    "lidl": {
     "label": "Tortilla wraps XXL 740 g (8 stuks)",
@@ -1243,7 +1315,8 @@
     "label": "Verstegen Za’atar 27 g",
     "packSize": 27,
     "packUnit": "g",
-    "priceCents": 359
+    "priceCents": 359,
+    "stale": true
    }
   },
   "zoete aardappel": {
@@ -1251,7 +1324,8 @@
     "label": "AH Oranje zoete aardappel 1 kg",
     "packSize": 1000,
     "packUnit": "g",
-    "priceCents": 379
+    "priceCents": 379,
+    "stale": true
    },
    "lidl": {
     "label": "Zoete aardappelen 1 kg",
@@ -1265,7 +1339,8 @@
     "label": "AH Sour cream 125 g",
     "packSize": 125,
     "packUnit": "g",
-    "priceCents": 119
+    "priceCents": 119,
+    "stale": true
    },
    "lidl": {
     "label": "Biologische zure room 200 g",
@@ -1279,7 +1354,8 @@
     "label": "AH Terra Zwarte bonen 400 g",
     "packSize": 400,
     "packUnit": "g",
-    "priceCents": 95
+    "priceCents": 95,
+    "stale": true
    },
    "lidl": {
     "label": "Zwarte bonen (blik)",
